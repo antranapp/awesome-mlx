@@ -85,6 +85,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [ModelTower](https://github.com/dan-cube/modeltower): Native macOS console for oMLX: installs it, loads and switches models with memory estimates (does it fit, the most it can reach at full context), self-tests each model after loading, and gives each client app its own key through a gateway that only passes loaded models. Apache-2.0.
 - [MLX Stack](https://github.com/mukhanov/mlx-stack): Native macOS menu-bar app that runs local LLMs on Apple Silicon with MLX or llama.cpp and serves them to coding agents (pi, omp, opencode, Claude Code, DeepSeek Harness) over OpenAI- and Anthropic-compatible APIs on localhost. Model manager with RAM-budgeted downloads, launch parameters with a live memory forecast, and a live monitor of decode rate, context usage and system load. Installable via Homebrew.
 - [MLXL3](https://github.com/0xZKnw/mlxl3): Rust inference engine for EXL3-quantized models on Apple Silicon, built on MLX with custom Metal kernels. Native SwiftUI app with an agent that works in your folders, image generation and an OpenAI-compatible server, plus a CLI. Optional speculative decoding with MTP heads or DFlash2 drafters, always verified by the target model. `brew install 0xzknw/mlxl3/mlxl3`. GPL-3.0.
+- [story-forge](https://github.com/nicedreamzapp/story-forge): Local generative film pipeline on Apple Silicon, from script to finished film, no cloud.
 
 ## Demo
 
