@@ -23,6 +23,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [Using MLX at Hugging Face](https://huggingface.co/docs/hub/en/mlx)
 - [llama-3-8B-Instruct-function-calling](https://huggingface.co/mzbac/llama-3-8B-Instruct-function-calling): This model is fine-tuned based on Meta-Llama/Meta-Llama-3-8B instructions via mlx-lm.
 - [Jebadiah](https://huggingface.co/collections/frontier-infra/jebadiah-open-system-one-decision-models-6ab80765ddd3fa0b3eba5213): Apache-2.0 decision models (4B, 9B, 27B) with MLX builds that answer typed choice, yes/no and score questions about JSON state, returning a calibrated probability per option from label-token logits in one forward pass.
+- [fdem](https://huggingface.co/collections/davidleitw/fdem-v01-6afdacfe2c0d11e58e254db5): Apache-2.0 models (4B and 9B, fine-tuned from Qwen3.5) with MLX builds that read a document (text, a page image or a PDF page) and fill in the fields you list, such as an invoice number or a total. Trained to return null, with a reason, when the document does not state a field. Runs on a Mac through mlx-vlm; `pip install fdem-extract`.
 
 ## Libraries and Tools
 
