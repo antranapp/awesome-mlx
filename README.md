@@ -26,9 +26,9 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 
 ## Libraries and Tools
 
+- [fastforks](https://github.com/kleinicke/fastforks): Faster versions of ~600 published computer-vision models (depth, stereo, optical flow, segmentation, detection, classification, backbones) behind one API, with an MLX backend on Apple silicon (currently dynamically converted, moving to hand-written MLX ports).
 - [ncm-mlx](https://github.com/janmus1c/ncm-mlx): Next-Concept Modeling (parallel coarse-to-fine text generation) in MLX. Runs the released HazyResearch TinyStories and Sudoku checkpoints on the Apple GPU with output parity to upstream PyTorch, and trains NCM models from scratch. `pip install ncm-mlx`.
 - [DeeWaanAI Serve](https://github.com/DeeWaanAI/deewaanai-serve) - Open research prototype: pinned-expert MoE serving on MLX. Measured a RAM/model-size concurrency crossover (up to ~2x concurrent users vs llama.cpp) and streams models larger than RAM as a proof of concept. AGPL-3.0.
-
 - [atlas](https://github.com/Matth21/atlas): Measured-cost LLM quantizer — profiles per-block KL sensitivity, then solves (bit-width, group-size) allocation exactly for any RAM budget (`atlas <model> --budget-gb 6`). Ships pre-computed cost tables; runs entirely on-device.
 - [mlxserver](https://www.mlxserver.com/): This Python library is the easist way to begin building on top of Apple's machine learning library, MLX.
 - [mlx-llm](https://github.com/riccardomusmeci/mlx-llm): Large Language Models (LLMs) applications and tools running on Apple Silicon in real-time with Apple MLX.
@@ -49,6 +49,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [keras-mlx](https://github.com/keras-team/keras-mlx): MLX backend for Keras 3, so Keras models can train and run on Apple silicon.
 - [PyOllaMx (Ollama + MlX)](https://github.com/kspviswa/pyOllaMx): Your gateway to both Ollama & Apple MlX models
 - [mlx-bench](https://github.com/argmaxinc/mlx-bench): Benchmark MLX Performance across commits
+- [solvetime](https://github.com/audenvenn/solvetime): Coding-agent benchmark for local models on Apple Silicon: tasks solved and time to solution per engine and build (mlx-lm, LM Studio, oMLX, MTPLX, Ollama, llama.cpp, ...), with every trajectory published
 - [mlx-image](https://github.com/riccardomusmeci/mlx-image): mlx image models for Apple Silicon machines
 - [mlx-local-server](https://github.com/Doriandarko/mlx-local-server): A tiny server to run local inference on MLX model in the style of OpenAI
 - [AutoMLX](https://github.com/wsvn53/AutoMLX): An easy-to-use LLMs inference tool for quickly loading models accelerated by the Apple MLX framework on Mac devices, and providing a simple and compatible API interface for integration with other LLMs tools.
@@ -59,13 +60,11 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [mlx-serve](https://github.com/ddalcu/mlx-serve): Native Zig inference server for Apple Silicon. OpenAI- and Anthropic-compatible APIs (works with Claude Code), runs both MLX and GGUF models, with speculative decoding and KV-cache quantization. Ships MLX Core, a macOS menu-bar app with chat, agent mode, and tool calling.
 - [MTPLX](https://github.com/youssofal/MTPLX): Native multi-token prediction inference engine and Mac app for Apple Silicon. Runs Qwen 3.5, 3.6 and 3.8 with their MTP heads, exact at any temperature, up to 125 tok/s on Qwen 3.8 Flash Next on an M5 Max. OpenAI and Anthropic compatible server, works with Claude Code, OpenCode and Continue.
 - [Espetero](https://github.com/JarJarFran/espetero): Native C++20/Metal inference server for Apple Silicon (not built on MLX) that loads MLX-format models, and GGUF, and serves OpenAI, Anthropic and Ollama APIs; continuous batching in one GPU pass per step, MTP drafts, grammar-constrained output.
-
 - [docker_mlx_cpp](https://github.com/RobotFlow-Labs/docker_mlx_cpp) - The NVIDIA Container Toolkit for Mac. Give any Docker container full Metal GPU access. 107+ GPU operations via MLX.
 - [mlx-teacache](https://github.com/IonDen/mlx-teacache): TeaCache step-skipping wrapper for mflux FLUX models on Apple Silicon, with per-variant benchmark notes.
 - [mlx-taef](https://github.com/IonDen/mlx-taef): TAESD/TAEF tiny autoencoders in MLX for fast diffusion latent previews and low-memory decode on Apple Silicon.
 - [mlx-sparse](https://github.com/waleed-sh/mlx-sparse): Sparse array containers, primitives and linear algebra for MLX.
 - [MacProvider](https://github.com/Augustas11/macprovider): Coordinator + gateway that turns any Apple Silicon Mac into a remote-addressable mlx-lm endpoint. OpenAI-compatible API, outbound-WebSocket provider daemon (no port-forwarding), and signed receipts binding (prompt, output, provider) for verifiable inference.
-
 - [mlx-smolvla](https://github.com/daniiarabdiev/mlx-smolvla): SmolVLA on Apple Silicon with an MLX-native runtime for checkpoint inference, LeRobot-protocol serving, preview LoRA training, and PyTorch parity gates.
 - [claude-code-local](https://github.com/nicedreamzapp/claude-code-local): MLX-native local server that speaks the Anthropic Messages API, so Claude Code runs fully on-device on Apple Silicon. Includes tool-call parsing for Qwen, Gemma, Hermes and other open models.
 - [nemotron-omni-mlx](https://github.com/nicedreamzapp/nemotron-omni-mlx): Pure MLX runtime for NVIDIA Nemotron Omni (text, vision and audio) on Apple Silicon, with parity tests against NVIDIA's PyTorch reference.
@@ -81,6 +80,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [LLMTraceFX](https://github.com/Siddhant-K-code/LLMTraceFX): Evidence-first inference measurement for MLX-LM on Apple Silicon, with Apple Instruments (Metal) trace import, per-metric provenance and correctness-checked workloads. Apache-2.0.
 - [inference-vitals](https://github.com/urbanmorph/inference-vitals): One screen for MLX inference and fine-tunes on Apple Silicon: tokens per second, training and validation loss, memory pressure, swap, GPU temperature and power on the same timeline. `uv tool install inference-vitals`.
 - [mlxvs](https://github.com/mikepapadim/mlxvs): Vector search on the Apple Silicon GPU with MLX. A CAGRA graph index (as in NVIDIA cuVS) with filtered search, exact k-NN, k-means and k-NN graphs (NN-Descent), exported to hnswlib and JVector, with a C API. `pip install mlxvs`. Apache-2.0.
+- [MLX Stack](https://github.com/mukhanov/mlx-stack): Native macOS menu-bar app that runs local LLMs on Apple Silicon with MLX or llama.cpp and serves them to coding agents (pi, omp, opencode, Claude Code, DeepSeek Harness) over OpenAI- and Anthropic-compatible APIs on localhost. Model manager with RAM-budgeted downloads, launch parameters with a live memory forecast, and a live monitor of decode rate, context usage and system load. Installable via Homebrew.
 
 ## Demo
 
@@ -112,6 +112,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 * [Murmury](https://github.com/GianlucaBave/murmury): macOS app that transcribes the other side of a video call on-device with Whisper large-v3-turbo on MLX (mlx-whisper) and shows short answers from your own documents in a floating window excluded from screen capture. GPL-3.0.
 * [Boulito](https://github.com/Bouliw/boulito): Voice assistant for macOS that runs entirely on the Mac, with Parakeet speech recognition and a Qwen 3.5 model on MLX, to control apps, YouTube in Safari, music, timers and dictation in English or French.
 * [VoxtMini](https://github.com/hehehai/VoxtMini): Dictation for macOS on Apple Silicon. Qwen3-ASR runs on native MLX servers (C++, no Python) and Qwen3.5 or Hy-MT2 in a Swift MLX process, so speech is typed, translated or rewritten at the cursor in any app without a cloud service. (Apache-2.0)
+* [Athena](https://github.com/alaskanloosemoose-dotcom/athena-lattice-agent): Local chat companion for Apple Silicon that paints its replies with FLUX.2 [klein] 4B through MFlux, next to a 9B model in Ollama. Unloads the LLM before each render so both fit in 16 GB.
 
 ## MLX Swift
 - [MLX Swift](https://github.com/ml-explore/mlx-swift): Swift API for MLX
@@ -132,3 +133,4 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [Pretype](https://github.com/nikiomori/Pretype): System-wide autocomplete for macOS. Copilot-style suggestions, typo fixes, rewrites and dictation in any text field, from Gemma, Qwen and MiniCPM models running on MLX Swift. Fully offline. (MIT)
 - [Pocket AI Lab](https://github.com/ananasDDA/pocket-ai-lab): Offline LLM app for iPhone. Runs MLX models from Hugging Face on-device through MLX Swift (text and vision), alongside llama.cpp, Core ML and Apple Foundation Models, with a memory-fit check before download and a built-in benchmark. On the App Store, no account. (MIT)
 - [OLIV](https://github.com/chayapats/oliv): Push-to-talk Thai and English dictation for macOS. Typhoon Whisper Turbo and Gemma E2B run on-device through MLX Swift, and a Rust core turns tech words that Thai speech-to-text spells in Thai script back into English. Offline after the model download, no account. (MIT)
+- [AudioSmith](https://github.com/hehehai/AudioSmith): Voice studio for Apple Silicon Macs. Its models (Qwen3-TTS, Kokoro, VoxCPM2, Qwen3-ASR, Whisper and others) run in a Swift helper on mlx-swift and mlx-audio-swift: text to speech, voice cloning and design, audiobooks, video dubbing and transcription with speakers. Local OpenAI-compatible API and MCP server. (AGPL-3.0)
