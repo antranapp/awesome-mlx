@@ -87,6 +87,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [MLXL3](https://github.com/0xZKnw/mlxl3): Rust inference engine for EXL3-quantized models on Apple Silicon, built on MLX with custom Metal kernels. Native SwiftUI app with an agent that works in your folders, image generation and an OpenAI-compatible server, plus a CLI. Optional speculative decoding with MTP heads or DFlash2 drafters, always verified by the target model. `brew install 0xzknw/mlxl3/mlxl3`. GPL-3.0.
 - [story-forge](https://github.com/nicedreamzapp/story-forge): Local generative film pipeline on Apple Silicon, from script to finished film, no cloud.
 - [podcast-to-notion-skill](https://github.com/JinghaoZhao/podcast-to-notion-skill): Local-first Apple Silicon podcast diarization and ASR pipeline using Senko CoreML + MLX Qwen3-ASR-1.7B (~75× real-time) with bilingual Notion MCP sync. (MIT)
+- [RawMetal](https://github.com/anarh1st47/rawmetal): Native C++20/Metal 3 & 4 and Apple Neural Engine inference engine for Apple Silicon (not built on MLX) that zero-copy mmaps MLX affine (2–8 bit & mixed), all 21 GGUF formats, HuggingFace BF16/F16, and Ollama models with SIP on. Supports Gemma 4 (+ Vision), Qwen 4 (direct-NVMe PLE, MTP), Qwen 3.5/3.8 (+ DFlash2), Llama 3/4, DeepSeek MLA, wired NVMe SSD MoE streaming (125B on 48 GB Macs), checksummed SSD prefix caching, and OpenAI/Anthropic APIs. `brew install anarh1st47/rawmetal/rawmetal`. Apache-2.0.
 
 ## Demo
 
