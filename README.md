@@ -88,6 +88,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [story-forge](https://github.com/nicedreamzapp/story-forge): Local generative film pipeline on Apple Silicon, from script to finished film, no cloud.
 - [podcast-to-notion-skill](https://github.com/JinghaoZhao/podcast-to-notion-skill): Local-first Apple Silicon podcast diarization and ASR pipeline using Senko CoreML + MLX Qwen3-ASR-1.7B (~75× real-time) with bilingual Notion MCP sync. (MIT)
 - [RawMetal](https://github.com/anarh1st47/rawmetal): Native C++20/Metal 3 & 4 and Apple Neural Engine inference engine for Apple Silicon (not built on MLX) that zero-copy mmaps MLX affine (2–8 bit & mixed), all 21 GGUF formats, HuggingFace BF16/F16, and Ollama models with SIP on. Supports Gemma 4 (+ Vision), Qwen 4 (direct-NVMe PLE, MTP), Qwen 3.5/3.8 (+ DFlash2), Llama 3/4, DeepSeek MLA, wired NVMe SSD MoE streaming (125B on 48 GB Macs), checksummed SSD prefix caching, and OpenAI/Anthropic APIs. `brew install anarh1st47/rawmetal/rawmetal`. Apache-2.0.
+- [mlx-het-turbo](https://github.com/LiuTianjie/mlx-het-turbo): Metal GPU/NAX + zero-copy IOSurface CoreML ANE co-scheduling runtime, native SwiftUI macOS app, ComfyUI nodes, MCP server, and drop-in LLM prefill block (`HetLLMPrefillBlock`) across M1–M6+ Apple Silicon, built on MLX and `mflux` checkpoints. Apache-2.0.
 
 ## Demo
 
