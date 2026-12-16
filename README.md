@@ -126,6 +126,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 * [VoxtMini](https://github.com/hehehai/VoxtMini): Dictation for macOS on Apple Silicon. Qwen3-ASR runs on native MLX servers (C++, no Python) and Qwen3.5 or Hy-MT2 in a Swift MLX process, so speech is typed, translated or rewritten at the cursor in any app without a cloud service. (Apache-2.0)
 * [claudie-talkie](https://github.com/pavel-mikhalchuk/claudie-talkie): Hands-free voice input for Claude Code on macOS. Silero VAD hears when you stop talking (or say "over"), Whisper large-v3-turbo transcribes it on MLX (mlx-whisper), and the text goes straight into the running Claude Code session. (MIT)
 * [Athena](https://github.com/alaskanloosemoose-dotcom/athena-lattice-agent): Local chat companion for Apple Silicon that paints its replies with FLUX.2 [klein] 4B through MFlux, next to a 9B model in Ollama. Unloads the LLM before each render so both fit in 16 GB.
+* [SimulSub](https://github.com/chc108/SimulSub-app): Real-time translated subtitle overlay for macOS that captures system or per-app audio, transcribes locally with mlx-whisper (or Gemini Live / Apple Speech), and translates with Ollama or cloud LLMs, with screen OCR and live chat translation. (GPL-3.0)
 
 ## MLX Swift
 - [MLX Swift](https://github.com/ml-explore/mlx-swift): Swift API for MLX
