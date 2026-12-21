@@ -93,6 +93,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [mlx-het-turbo](https://github.com/LiuTianjie/mlx-het-turbo): Metal GPU/NAX + zero-copy IOSurface CoreML ANE co-scheduling runtime, native SwiftUI macOS app, ComfyUI nodes, MCP server, and drop-in LLM prefill block (`HetLLMPrefillBlock`) across M1–M6+ Apple Silicon, built on MLX and `mflux` checkpoints. Apache-2.0.
 - [LocalKVFlash](https://github.com/jfson/LocalKVFlash): SSD-backed KV-cache, cold sparse-table offloading (zero weight re-quantization, `0 B` exit residue), and 6-tier lossless speculative decoding (DFlash 2/v1, native MTP, EAGLE-3, adaptive N-gram prompt lookup, `mx.async_eval`) for Apple Silicon MLX and GGUF models, with OpenAI/Ollama APIs, native macOS app, Python/TS SDK, and zero-install CLI (`npx localkvflash run -d`). MIT.
 - [MedMLX](https://github.com/MedMLX/medmlx): Medical imaging models ported to MLX and checked against their original implementations, including TotalSegmentator, nnU-Net, MedSAM2 and NVIDIA VISTA-3D. Segmentation, detection, synthetic CT, MRI and PET, and CT question answering through one Python API, CLI and MCP server. `uv tool install --python 3.13 "medmlx[all,mcp]"`. Apache-2.0.
+- [inkling2-mlx](https://github.com/internet-projects/inkling2-mlx): MLX-VLM with Inkling-specific decode and prefill kernels for running Thinking Machines' Inkling 2 Mini (a looped mixture-of-experts model) on Apple Silicon, with text and image input.
 
 ## Demo
 
