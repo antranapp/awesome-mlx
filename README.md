@@ -7,6 +7,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 ### 2026
 
 - [oMLX on Mac: install, tune and benchmark a local LLM server](https://jacar.es/en/how-to-install-and-tune-omlx-on-m5-max-128-gb/) — M5 Max 128 GB benchmarks and tuning (2026)
+- [Mac mini cluster for local LLMs: exo, MLX distributed and RDMA over Thunderbolt 5](https://devpulse.sh/local-ai/mac-mini-cluster) — Fit and cost matrices for 1–4 minis, setup steps and benchmarks (2026)
 
 ### 2024
 
@@ -90,9 +91,11 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [RawMetal](https://github.com/anarh1st47/rawmetal): Native C++20/Metal 3 & 4 and Apple Neural Engine inference engine for Apple Silicon (not built on MLX) that zero-copy mmaps MLX affine (2–8 bit & mixed), all 21 GGUF formats, HuggingFace BF16/F16, and Ollama models with SIP on. Supports Gemma 4 (+ Vision), Qwen 4 (direct-NVMe PLE, MTP), Qwen 3.5/3.8 (+ DFlash2), Llama 3/4, DeepSeek MLA, wired NVMe SSD MoE streaming (125B on 48 GB Macs), checksummed SSD prefix caching, and OpenAI/Anthropic APIs. `brew install anarh1st47/rawmetal/rawmetal`. Apache-2.0.
 - [distill](https://github.com/modelpath-dev/Distill): Captures what you ask Claude Code or Codex through a local proxy, trains a LoRA adapter per repeated task (commit messages, docstrings, tests) with mlx-lm, and hands a task to the local model once it beats the untrained model on held-out examples. `brew install modelpath-dev/tap/distill`. Apache-2.0.
 - [mlx-het-turbo](https://github.com/LiuTianjie/mlx-het-turbo): Metal GPU/NAX + zero-copy IOSurface CoreML ANE co-scheduling runtime, native SwiftUI macOS app, ComfyUI nodes, MCP server, and drop-in LLM prefill block (`HetLLMPrefillBlock`) across M1–M6+ Apple Silicon, built on MLX and `mflux` checkpoints. Apache-2.0.
+- [PrismMLX](https://github.com/tudor-22/PrismMLX): High-throughput MLX inference engine for Apple Silicon with lookup and DFlash speculative decoding, exact target verification and an OpenAI-compatible server.
 - [LocalKVFlash](https://github.com/jfson/LocalKVFlash): SSD-backed KV-cache, cold sparse-table offloading (zero weight re-quantization, `0 B` exit residue), and 6-tier lossless speculative decoding (DFlash 2/v1, native MTP, EAGLE-3, adaptive N-gram prompt lookup, `mx.async_eval`) for Apple Silicon MLX and GGUF models, with OpenAI/Ollama APIs, native macOS app, Python/TS SDK, and zero-install CLI (`npx localkvflash run -d`). MIT.
 - [MedMLX](https://github.com/MedMLX/medmlx): Medical imaging models ported to MLX and checked against their original implementations, including TotalSegmentator, nnU-Net, MedSAM2 and NVIDIA VISTA-3D. Segmentation, detection, synthetic CT, MRI and PET, and CT question answering through one Python API, CLI and MCP server. `uv tool install --python 3.13 "medmlx[all,mcp]"`. Apache-2.0.
 - [fonia](https://github.com/reidemeister94/fonia): Local multilingual speech-to-text CLI and warm daemon for Apple Silicon built on MLX. Runs a custom batched engine for 8-bit Cohere Transcribe 2 (~86x RT on LibriSpeech test-clean, 0% silence hallucinations, ~2.3 GiB active RAM), with on-demand word-timed `.srt`/`.vtt` subtitles, `stdin`/JSON piping, multi-file batching, live dictation, and preset switching (`nano`, `parakeet`, `qwen`, `whisper`). `uv tool install fonia` or `brew install reidemeister94/tap/fonia`. MIT.
+- [inkling2-mlx](https://github.com/internet-projects/inkling2-mlx): MLX-VLM with Inkling-specific decode and prefill kernels for running Thinking Machines' Inkling 2 Mini (a looped mixture-of-experts model) on Apple Silicon, with text and image input.
 
 ## Demo
 
