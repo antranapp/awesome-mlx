@@ -96,6 +96,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [MedMLX](https://github.com/MedMLX/medmlx): Medical imaging models ported to MLX and checked against their original implementations, including TotalSegmentator, nnU-Net, MedSAM2 and NVIDIA VISTA-3D. Segmentation, detection, synthetic CT, MRI and PET, and CT question answering through one Python API, CLI and MCP server. `uv tool install --python 3.13 "medmlx[all,mcp]"`. Apache-2.0.
 - [fonia](https://github.com/reidemeister94/fonia): Local multilingual speech-to-text CLI and warm daemon for Apple Silicon built on MLX. Runs a custom batched engine for 8-bit Cohere Transcribe 2 (~86x RT on LibriSpeech test-clean, 0% silence hallucinations, ~2.3 GiB active RAM), with on-demand word-timed `.srt`/`.vtt` subtitles, `stdin`/JSON piping, multi-file batching, live dictation, and preset switching (`nano`, `parakeet`, `qwen`, `whisper`). `uv tool install fonia` or `brew install reidemeister94/tap/fonia`. MIT.
 - [inkling2-mlx](https://github.com/internet-projects/inkling2-mlx): MLX-VLM with Inkling-specific decode and prefill kernels for running Thinking Machines' Inkling 2 Mini (a looped mixture-of-experts model) on Apple Silicon, with text and image input.
+- [metal-ssm](https://github.com/karpev98/metal-ssm): Metal kernels for training and running Mamba-1/2, Gated DeltaNet, Kimi Delta Attention, RWKV-4 to 7 and xLSTM layers in MLX, with single-token decode steps and Keras 3 layers. Also works with PyTorch MPS. `pip install "metal-ssm[mlx]"`. Apache-2.0.
 
 ## Demo
 
