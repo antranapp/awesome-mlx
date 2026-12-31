@@ -8,6 +8,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 
 - [oMLX on Mac: install, tune and benchmark a local LLM server](https://jacar.es/en/how-to-install-and-tune-omlx-on-m5-max-128-gb/) — M5 Max 128 GB benchmarks and tuning (2026)
 - [Mac mini cluster for local LLMs: exo, MLX distributed and RDMA over Thunderbolt 5](https://devpulse.sh/local-ai/mac-mini-cluster) — Fit and cost matrices for 1–4 minis, setup steps and benchmarks (2026)
+- [Qwen3-ASR 0.6B vs 1.7B on a Mac: accuracy, speed and memory](https://actnow.dev/benchmarks/qwen3-asr-0-6b-vs-1-7b-mac) — Accuracy, speed and memory of four MLX versions on an M4 Mac mini with 16 GB, in English, Chinese and Japanese, with raw data and scripts (2026)
 
 ### 2024
 
