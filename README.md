@@ -8,6 +8,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 
 - [oMLX on Mac: install, tune and benchmark a local LLM server](https://jacar.es/en/how-to-install-and-tune-omlx-on-m5-max-128-gb/) — M5 Max 128 GB benchmarks and tuning (2026)
 - [Mac mini cluster for local LLMs: exo, MLX distributed and RDMA over Thunderbolt 5](https://devpulse.sh/local-ai/mac-mini-cluster) — Fit and cost matrices for 1–4 minis, setup steps and benchmarks (2026)
+- [MLX vs Ollama on Mac: repeatable local testing guide & Apple Silicon memory planner](https://runonmine.com/mlx-vs-ollama) — Reproducible 4K/16K/32K TTFT, decode throughput, and unified memory budget methodology for Apple Silicon Macs (2026)
 
 ### 2024
 
