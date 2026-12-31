@@ -102,6 +102,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [OXIL](https://github.com/zach0028/oxil): Pure Rust and Direct Metal 4 LLM/VLM inference engine for Apple Silicon (M1–M6) supporting MLX affine (2–8 bit), zero-copy GGUF v3, FP8, and OXIL FITQ checkpoints. Features HYPIC mid-context edit cache stitching, streamed NVMe TQ4 cold resume (500K tokens in 3.3s on M1 Max), batched speculative decoding (DFlash2/MTP), OpenAI/Anthropic APIs, and a 330 KB pure Swift MacBook notch live HUD. `brew install zach0028/oxil/oxil`. Apache-2.0.
 - [Orbit](https://github.com/decaf7/orbit): Open-source voice assistant for the Mac in English and Arabic. Speech recognition, both voices and a small model that understands simple commands run locally on MLX; bigger tasks go to Claude.
 - [voice-memory](https://github.com/a47968207-hash/voice-memory): Local Apple Silicon voice-to-Obsidian pipeline that clones iPhone Voice Memos (`APFS cp -c`) and Plaud NotePin recordings, chaining Silero VAD, pyannote diarization, CAM++ speaker verification, and MLX Qwen3-ASR-1.7B-8bit (`0 MB` idle RAM via `launchd`). MIT.
+- [mimi](https://github.com/imi4u36d/mimi): Local LLM console for Mac that installs and orchestrates four inference engines (Splash, oMLX, MTPLX, MLX-Serve) with shared model weights, model downloads and chat, and one local gateway serving both OpenAI and Claude APIs. (MIT)
 
 ## Demo
 
