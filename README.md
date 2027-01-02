@@ -30,6 +30,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 
 ## Libraries and Tools
 
+- [DuplexRT](https://github.com/duplexrt-project/duplexrt): Real-time C++20 + MLX/Metal inference and serving engine for full-duplex omni models (live video + audio in, text + 24 kHz voice out) with zero PyTorch. Runs Qwen3-Omni-30B-A3B directly from Hugging Face checkpoints in ~21.1 GB unified memory (MXFP4) with 0.00 MB/min live video KV growth, 2 ms slice preemption, and playout-synced barge-in rollback. Apache-2.0.
 - [indextts-mlx](https://github.com/realAllenSong/indextts-mlx): IndexTTS-2.5 voice cloning on Apple Silicon in one 2.4 GB model download, with the reference-voice front end (W2V-BERT, CAMPPlus) on MLX too, so no PyTorch or librosa at run time. Packaged from the vanch007 and blossomstack MLX ports. (MIT; model under the bilibili licence)
 - [fastforks](https://github.com/kleinicke/fastforks): Faster versions of ~600 published computer-vision models (depth, stereo, optical flow, segmentation, detection, classification, backbones) behind one API, with an MLX backend on Apple silicon (currently dynamically converted, moving to hand-written MLX ports).
 - [ncm-mlx](https://github.com/janmus1c/ncm-mlx): Next-Concept Modeling (parallel coarse-to-fine text generation) in MLX. Runs the released HazyResearch TinyStories and Sudoku checkpoints on the Apple GPU with output parity to upstream PyTorch, and trains NCM models from scratch. `pip install ncm-mlx`.
