@@ -104,6 +104,7 @@ An awesome list dedicated to the [MLX library](https://github.com/ml-explore/mlx
 - [Orbit](https://github.com/decaf7/orbit): Open-source voice assistant for the Mac in English and Arabic. Speech recognition, both voices and a small model that understands simple commands run locally on MLX; bigger tasks go to Claude.
 - [voice-memory](https://github.com/a47968207-hash/voice-memory): Local Apple Silicon voice-to-Obsidian pipeline that clones iPhone Voice Memos (`APFS cp -c`) and Plaud NotePin recordings, chaining Silero VAD, pyannote diarization, CAM++ speaker verification, and MLX Qwen3-ASR-1.7B-8bit (`0 MB` idle RAM via `launchd`). MIT.
 - [mimi](https://github.com/imi4u36d/mimi): Local LLM console for Mac that installs and orchestrates four inference engines (Splash, oMLX, MTPLX, MLX-Serve) with shared model weights, model downloads and chat, and one local gateway serving both OpenAI and Claude APIs. (MIT)
+- [NEUROBOY](https://neuroboy.ai): Apple Silicon macOS app that runs a quantized 9B core via a native Rust/MLX sidecar and hot-swaps 32 MB domain-specialist LoRA cartridges (Finance, Systems Dev, Parametric 3D CAD, Clinical, Legal) offline on Metal, with a companion MCP server.
 
 ## Demo
 
